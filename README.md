@@ -1,7 +1,7 @@
 <h1 align="center">Oi 👋, Eu sou Sidney Bispo!</h1>
 <h3 align="center">Apaixonado por Ciencia de Dados e Inteligencia Artificial</h3>
 
-- 🔭 Atualmente estou trabalhando com projetos para qualquer modelo de negócio. [previsao score](https://github.com/sidneybispo/previsao-score-ia)
+- 🔭 Atualmente estou trabalhando com projetos para qualquer modelo de negócio. https://github.com/sidneybispo/agente-vendas
 
 - 🌱 Estou me especializando em: **Generative AI e Machine Learning.**
 
