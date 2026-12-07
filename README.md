@@ -1,5 +1,5 @@
 <h1 align="center">Oi 👋, Eu sou Sidney Bispo!</h1>
-<h3 align="center">Apaixonado por Ciencia de Dados e Inteligencia Artificial</h3>
+<h3 align="center">Cientista de Dados de Dados e Engenheiro de Inteligencia Artificial</h3>
 
 - 🔭 Atualmente estou trabalhando com projetos para qualquer modelo de negócio. https://github.com/sidneybispo/agente-vendas
 
