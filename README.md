@@ -3,9 +3,9 @@
 
 - 🔭 Atualmente estou trabalhando com projetos para qualquer modelo de negócio. https://github.com/sidneybispo/agente-vendas
 
-- 🌱 Especializado em: **Generative AI e Machine Learning.**
+- 🌱 Especializado em: **AgentsAI, Generative AI e Machine Learning.**
 
-- 💬 Me pergunte sobre:  **AgentsAI, LangChain, Databricks, Google Colab, MLOps, Java, C#, Streamlit, ReactPy, CrewAI, Python e SQL.**
+- 💬 Me pergunte sobre:  **AgentsAI, LangChain, Databricks, Google Colab, MLOps, Cloud, Java, C#, Streamlit, ReactPy, CrewAI, Python e SQL, NOSQL.**
 
 - 📫 Voce me acha:  **sidneydev@outlook.com**
 
